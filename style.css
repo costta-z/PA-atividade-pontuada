@@ -232,3 +232,12 @@ footer {
         font-size: 36px;
     }
 }
+
+.foto-perfil {
+    width: 350px; /* Largura da foto */
+    height: 350px; /* Altura da foto */
+    border-radius: 50%; /* Deixa a imagem perfeitamente redonda */
+    object-fit: cover; /* Garante que a foto não fique achatada ou esticada */
+    margin-bottom: 20px; /* Dá um espaço entre a foto e o texto "Olá, eu sou..." */
+    border: 3px solid #333; /* Opcional: adiciona uma bordinha ao redor da foto */
+}
